@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+lxml
+pandas
+curl_cffi
+playwright
+tqdm

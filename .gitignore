@@ -1,0 +1,17 @@
+# Sensitive files
+proxy.txt
+hltv_cookies.json
+
+# Demo files (exceed GitHub 100 MB limit)
+demos/
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code / Playwright MCP
+.claude/
+.playwright-mcp/
+
+# Test artifacts
+test_hltv.png
